@@ -1,0 +1,9 @@
+.gradle/
+build/
+*/build/
+.cxx/
+*/.cxx/
+local.properties
+.idea/
+third_party/
+*.apk

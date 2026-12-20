@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_bg">#FF1B1D21</color>
+    <color name="key_bg">#FF2E3138</color>
+    <color name="key_text">#FFECEEF2</color>
+    <color name="sub_text">#FFA3AAB6</color>
+    <color name="mic_idle">#FF5C8BF0</color>
+    <color name="mic_rec">#FFF0605A</color>
+    <color name="mic_busy">#FF5D6573</color>
+</resources>
